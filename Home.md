@@ -1,5 +1,14 @@
 The Java TestNG plugins allows you to execute TestNG tests in a Java project.
 
+# Loading the Plugin
+
+Here is how you load this plugin:
+
+```groovy
+javaTestNG = loadPlugin(id: "org.savantbuild.plugin:java-testng:0.1.0")
+```
+
+
 # Settings
 
 The Java TestNG plugin has one required setting, which specifies the Java version used to execute the tests with. The settings for the plugin are configured via the **JavaTestNGSettings** class. The **JavaTestNGPlugin** class has a field named **settings** that is the main instance of this class. Here is an example of configuring the plugin:
