@@ -1,9 +1,11 @@
+# Java TestNG Plugin
+
 The Java TestNG plugins allows you to execute TestNG tests in a Java project.
 
 **LATEST VERSION: 0.1.2**
 
 
-# Loading the Plugin
+## Loading the Plugin
 
 Here is how you load this plugin:
 
@@ -12,7 +14,7 @@ javaTestNG = loadPlugin(id: "org.savantbuild.plugin:java-testng:0.1.2")
 ```
 
 
-# Settings
+## Settings
 
 The Java TestNG plugin has one required setting, which specifies the Java version used to execute the tests with. The settings for the plugin are configured via the **JavaTestNGSettings** class. The **JavaTestNGPlugin** class has a field named **settings** that is the main instance of this class. Here is an example of configuring the plugin:
 
@@ -32,7 +34,7 @@ Here's an example of the **~/.savant/plugins/org.savantbuild.plugin.java.propert
 
 This class has additional fields that allow you to configure the command-line arguments passed to the Java when it is run, the verbosity of the TestNG output, and the location of the test reports. Here are the additional settings:
 
-## JVM Arguments
+### JVM Arguments
 
 You can specify additional parameters to the JVM when TestNG is run to execute your tests using the **jvmArguments** field on the settings class. Here is an example:
 
@@ -40,7 +42,7 @@ You can specify additional parameters to the JVM when TestNG is run to execute y
 javaTestNG.settings.jvmArguments = "-Dsome.param=true"
 ```
 
-## Verbosity
+### Verbosity
 
 You can control the verbosity of the TestNG output using the **verbosity** field on the settings class. Here is an example:
 
@@ -50,7 +52,7 @@ javaTestNG.settings.verbosity = 10
 
 The value is an integer where higher values mean more verbosity.
 
-## Report Output Directory
+### Report Output Directory
 
 The directory that the test reports are generated in can be changed using the **reportDirectory** field on the settings class. Here is an example:
 
@@ -58,7 +60,7 @@ The directory that the test reports are generated in can be changed using the **
 javaTestNG.settings.reportDirectory = Paths.get("build/reports/tests")
 ```
 
-## Dependencies
+### Dependencies
 
 You can configure the dependencies that are included when TestNG is run using the **dependencies** field on the settings class. Here is an example:
 
@@ -82,7 +84,7 @@ This configuration is the default. It ensures that the **provided**, **compile**
 | transitiveGroups | The transitive dependency groups to fetch. This is only used if transitive is set to true | List\<String> | false |
 
 
-# Executing Tests
+## Executing Tests
 
 This plugin provides a single method to run the tests. Here is an example of calling this method:
 
